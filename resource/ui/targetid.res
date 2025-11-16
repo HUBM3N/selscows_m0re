@@ -53,7 +53,7 @@
 		"HealthDeathWarning"	"0.49"
 		"font" "typosterReg12"
 		"TFFont"		"typosterReg12"
-		"HealthDeathWarningColor"	"255 128 128 255"
+		"HealthDeathWarningColor"	"low"
 		"TextColor"		"HudOffWhite"
 		"proportionaltoparent" "1"
 	}	

@@ -15,7 +15,7 @@
 		"enabled"		"1"	
 		"HealthBonusPosAdj"	"35"
 		"HealthDeathWarning"	"0.49"
-		"HealthDeathWarningColor"	"255 128 128 255"
+		"HealthDeathWarningColor"	"low"
 	}
 	
 	"PlayerStatusHealthImage"

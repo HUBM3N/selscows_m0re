@@ -366,7 +366,7 @@
 				"fieldName"		"playername"
 				"font"			"watermark"
 				"xpos"			"cs-0.5"
-				"ypos"			"2"
+				"ypos"			"1"
 				"zpos"			"7"
 				"wide"			"f2"//20
 				"tall"			"9"
@@ -377,7 +377,7 @@
 				"textAlignment"	"center"
 				"fgcolor" 		"255 255 255 255" 
 				"paintBackgroundtype" "2"
-				"bgcolor_override" "0 0 0 150"
+				"bgcolor_override" "0 0 0 0"
 				"proportionaltoparent"	"1"
 				"wrap" "0"
 			}
@@ -408,7 +408,7 @@
 				"ControlName"						"CTFClassImage"
 				"fieldName"							"classimage"
 				"xpos"								"cs-0.5"
-				"ypos"								"12"
+				"ypos"								"11"
 				"zpos"								"5"
 				"wide"								"9"
 				"tall"								"9"

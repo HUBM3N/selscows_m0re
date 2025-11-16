@@ -3126,7 +3126,7 @@
 		}
 		"8"
 		{
-			"font"		"resource/scheme/fonts/Typoster.rtf"
+			"font"		"resource/scheme/fonts/Typoster.ttf"
 			"name"		"typoster"
 		}
 		"9"

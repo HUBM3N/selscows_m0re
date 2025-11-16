@@ -9,6 +9,7 @@
 //=========================================================
 
 #base "scheme/fonts_scheme.res"
+//#base "scheme/fonts_scheme_vag.res"
 
 //=========================================================
 // BORDERS SCHEME

@@ -37,8 +37,11 @@ event HudHealthDyingPulseStop
 event HudLowAmmoPulse
 {
 	Animate	AmmoInClip		fgcolor		"low"			Linear 0.0 0.0
+	Animate	AmmoInClipShadow		fgcolor		"low"			Linear 0.0 0.0
 	Animate	AmmoInReserve		fgcolor		"low"			Linear 0.0 0.0
+	Animate	AmmoInReserveShadow		fgcolor		"low"			Linear 0.0 0.0
 	Animate	AmmoNoClip		fgcolor		"low"			Linear 0.0 0.0
+	Animate	AmmoNoClipShadow		fgcolor		"low"			Linear 0.0 0.0
 
 	
 	RunEvent HudLowAmmoPulseLoop	0.25
@@ -56,9 +59,9 @@ event HudLowAmmoPulseStop
 	StopEvent HudLowAmmoPulseLoop 0.0
 	Animate	AmmoInClip		fgcolor		"white"			Linear 0 0
 	Animate	ammonoclip		fgcolor		"white"			Linear 0 0
-	Animate	AmmoInreserve		fgcolor		"white"			Linear 0 0
+	Animate	AmmoInreserve		fgcolor		"theme"			Linear 0 0
 	Animate	AmmoInClipShadow		fgcolor		"white"			Linear 0.0 0.0
-	Animate	AmmoInReserveShadow		fgcolor 	"white"		Linear 0.0 0.0
+	Animate	AmmoInReserveShadow		fgcolor 	"theme"		Linear 0.0 0.0
 	Animate	AmmoNoClipShadow 	fgcolor		"white"			Linear 0.0 0.0
 
 
